@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Steve Jobs — The Visionary & Pioneer of Personal Computing</title>
+	<meta name="description" content="Explore the life, career, and legacy of Steve Jobs, co-founder of Apple Inc. and pioneer of the personal computer revolution." />
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<!-- Header & Hero Section -->
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="avatar-wrapper">
+				<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Steve_Jobs_Headshot_2010_%28cropped_4%29.jpg/500px-Steve_Jobs_Headshot_2010_%28cropped_4%29.jpg" alt="Steve Jobs Portrait" id="hero-avatar" />
+			</div>
+			<div class="hero">
+				<h1 class="name">Steve Jobs</h1>
+				<p class="tagline">Pioneer of the Personal Computer Revolution • Co-founder of Apple Inc. • Creative Visionary</p>
+				<p class="cta-row">
+					<a class="btn btn-primary" href="#timeline-sec">Explore Journey</a>
+					<a class="btn btn-ghost" href="#sandbox-sec">Calligraphy Corner</a>
+				</p>
+			</div>
+		</div>
+	</header>
+
+	<main class="container">
+		
+		<!-- Stats Grid Section -->
+		<section class="stats-grid">
+			<div class="glass-card stat-card">
+				<div class="stat-number">450+</div>
+				<div class="stat-label">Patents Granted</div>
+			</div>
+			<div class="glass-card stat-card">
+				<div class="stat-number">1976</div>
+				<div class="stat-label">Apple Founded</div>
+			</div>
+			<div class="glass-card stat-card">
+				<div class="stat-number">$7.4B</div>
+				<div class="stat-label">Pixar Disney Deal</div>
+			</div>
+			<div class="glass-card stat-card">
+				<div class="stat-number">1984</div>
+				<div class="stat-label">Macintosh Launch</div>
+			</div>
+		</section>
+
+		<!-- Introduction Section -->
+		<section id="about" class="glass-card">
+			<h2>The Man at the Intersection of Tech & Humanities</h2>
+			<p>
+				Steven Paul Jobs (February 24, 1955 – October 5, 2011) was an American businessman, inventor, and investor. As the co-founder of Apple Inc., he became a prominent figure in the microcomputer revolution of the 1970s and 1980s. Following his ousting from Apple in 1985, he founded NeXT and acquired Pixar, before returning in 1997 to rescue Apple from the brink of bankruptcy.
+			</p>
+			<p style="margin-top: 12px;">
+				Jobs was famous for his demanding perfectionism, design sensibilities, and iconic keynote product launches. His products—including the Apple II, Macintosh, iMac, iPod, iTunes, iPhone, App Store, and iPad—fundamentally transformed personal computing, music, and mobile communications.
+			</p>
+		</section>
+
+		<!-- Era Tabs Section -->
+		<section class="tabs-container glass-card" id="eras-sec">
+			<div class="tabs-header">
+				<button class="tab-btn active" onclick="switchTab(event, 'origins')">Origins (1955–1975)</button>
+				<button class="tab-btn" onclick="switchTab(event, 'foundation')">Apple Foundations (1976–1985)</button>
+				<button class="tab-btn" onclick="switchTab(event, 'wilderness')">Wilderness & Pixar (1985–1996)</button>
+				<button class="tab-btn" onclick="switchTab(event, 'renaissance')">The Renaissance (1997–2011)</button>
+			</div>
+
+			<div class="tabs-content">
+				<!-- Tab 1: Origins -->
+				<div id="origins" class="tab-pane active">
+					<h2>Early Life & Spiritual Awakening <span>Origins</span></h2>
+					<p>
+						Born in San Francisco in 1955, Jobs was adopted by Paul and Clara Jobs. His adoptive father Paul, a machinist and Coast Guard veteran, nurtured Steve’s love for mechanics in their garage workbench. During his schooling at Homestead High in Los Altos, he met fellow hobbyist Steve Wozniak.
+					</p>
+					<p style="margin-top: 12px;">
+						In 1972, Jobs attended Reed College but dropped out after one semester to avoid draining his parents' savings. However, he stayed on campus to audit courses, notably Robert Palladino's calligraphy course, which later inspired the proportional fonts and design focus of the Macintosh. In 1974, Jobs traveled through India looking for spiritual enlightenment, returned as a practitioner of Zen Buddhism, and worked as a technician for Atari.
+					</p>
+				</div>
+
+				<!-- Tab 2: Apple Foundations -->
+				<div id="foundation" class="tab-pane">
+					<h2>Birth of Apple & Macintosh <span>First Apple Era</span></h2>
+					<p>
+						On April 1, 1976, Jobs, Wozniak, and Ronald Wayne founded Apple Computer Company. To fund their first production run, Jobs sold his VW microbus, and Wozniak sold his HP scientific calculator. The Apple II, introduced in 1977, became one of the first highly successful mass-produced microcomputers.
+					</p>
+					<p style="margin-top: 12px;">
+						Jobs saw the commercial potential of graphical user interfaces (GUI) at Xerox PARC. This inspired the breakthrough Macintosh 128K in 1984, the first mass-market computer with a mouse and GUI. However, high prices and low initial performance led to internal friction. After a power struggle with CEO John Sculley and the board, Jobs departed Apple in September 1985.
+					</p>
+				</div>
+
+				<!-- Tab 3: Wilderness Years -->
+				<div id="wilderness" class="tab-pane">
+					<h2>NeXT, Pixar, and the Disney Connection <span>The Wilderness</span></h2>
+					<p>
+						Immediately after leaving Apple, Jobs founded NeXT Computer to build high-end workstations for higher education. In 1990, Tim Berners-Lee used a NeXT workstation at CERN to design the world's very first Web Server and Web Browser. Although hardware sales were low, the NeXTSTEP operating system became the software foundation for Apple's future.
+					</p>
+					<p style="margin-top: 12px;">
+						In 1986, Jobs bought the computer graphics division of Lucasfilm, renaming it Pixar. In 1995, Pixar co-produced the first fully computer-animated feature film, <em>Toy Story</em>, which achieved historic critical and box-office success. In 2006, Disney bought Pixar for $7.4 billion, making Jobs Disney’s largest individual shareholder (7% stake).
+					</p>
+				</div>
+
+				<!-- Tab 4: The Renaissance -->
+				<div id="renaissance" class="tab-pane">
+					<h2>Reviving Apple & Digital Innovations <span>The Renaissance</span></h2>
+					<p>
+						In 1997, Apple acquired NeXT for $400 million, bringing Jobs back to the struggling company. Named interim CEO, Jobs quickly cut failing projects like the Newton PDA, shifted Apple's focus back to core computing, and launched the colorful iMac in 1998, returning Apple to profitability.
+					</p>
+					<p style="margin-top: 12px;">
+						Under his leadership, Apple pioneered a series of digital revolutions: the iPod and iTunes Store (2001/2003) reshaped the music industry, the iPhone (2007) redefined mobile computing and app delivery, and the iPad (2010) created the modern tablet market. By 2011, Apple stood as the world's most valuable company. Jobs resigned as CEO in August 2011 and died on October 5, 2011.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Interactive Timeline Section -->
+		<section class="timeline-section" id="timeline-sec">
+			<h2 style="margin-bottom: 24px;">Key Milestones</h2>
+			
+			<div class="timeline-filters">
+				<button class="filter-btn active" onclick="filterTimeline('all')">All Events</button>
+				<button class="filter-btn" onclick="filterTimeline('innovation')">Innovations</button>
+				<button class="filter-btn" onclick="filterTimeline('corporate')">Corporate</button>
+				<button class="filter-btn" onclick="filterTimeline('personal')">Personal</button>
+			</div>
+
+			<div class="timeline-track">
+				<!-- 1955 -->
+				<div class="timeline-item" data-category="personal">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1955</span>
+						<span class="timeline-title">Birth & Adoption</span>
+						<span class="timeline-tag">Personal</span>
+					</div>
+					<p class="timeline-desc">Born in San Francisco, California on February 24 to Joanne Schieble and Abdulfattah Jandali; adopted immediately by Paul and Clara Jobs.</p>
+				</div>
+
+				<!-- 1972 -->
+				<div class="timeline-item" data-category="personal">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1972</span>
+						<span class="timeline-title">Reed College Calligraphy Audits</span>
+						<span class="timeline-tag">Personal</span>
+					</div>
+					<p class="timeline-desc">Enrolled at Reed College in Portland. Dropped out after one semester but stayed to audit classes, including the calligraphy course that influenced Macintosh typography.</p>
+				</div>
+
+				<!-- 1976 -->
+				<div class="timeline-item" data-category="corporate">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1976</span>
+						<span class="timeline-title">Co-founded Apple</span>
+						<span class="timeline-tag">Corporate</span>
+					</div>
+					<p class="timeline-desc">With Steve Wozniak and Ronald Wayne, founded Apple Computer Company in the garage of Jobs's parents' home to sell the Apple I computer board.</p>
+				</div>
+
+				<!-- 1977 -->
+				<div class="timeline-item" data-category="innovation">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1977</span>
+						<span class="timeline-title">Apple II Introduction</span>
+						<span class="timeline-tag">Innovation</span>
+					</div>
+					<p class="timeline-desc">Introduced the Apple II at the West Coast Computer Faire, establishing one of the first highly successful, mass-produced microcomputer products globally.</p>
+				</div>
+
+				<!-- 1984 -->
+				<div class="timeline-item" data-category="innovation">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1984</span>
+						<span class="timeline-title">Macintosh Launch</span>
+						<span class="timeline-tag">Innovation</span>
+					</div>
+					<p class="timeline-desc">Launched the revolutionary Macintosh 128K with a graphical user interface and mouse, heralded by the legendary "1984" Super Bowl commercial.</p>
+				</div>
+
+				<!-- 1985 -->
+				<div class="timeline-item" data-category="corporate">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1985</span>
+						<span class="timeline-title">Resigned from Apple & Founded NeXT</span>
+						<span class="timeline-tag">Corporate</span>
+					</div>
+					<p class="timeline-desc">Following a boardroom disagreement with CEO John Sculley, Jobs resigned from Apple and founded NeXT computer systems.</p>
+				</div>
+
+				<!-- 1986 -->
+				<div class="timeline-item" data-category="corporate">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1986</span>
+						<span class="timeline-title">Spun Out Pixar</span>
+						<span class="timeline-tag">Corporate</span>
+					</div>
+					<p class="timeline-desc">Acquired the Lucasfilm Computer Graphics Division for $10M and rebranded it as Pixar, leading to a major creative animation renaissance.</p>
+				</div>
+
+				<!-- 1995 -->
+				<div class="timeline-item" data-category="innovation">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1995</span>
+						<span class="timeline-title">Toy Story Premiere</span>
+						<span class="timeline-tag">Innovation</span>
+					</div>
+					<p class="timeline-desc">Served as Executive Producer for Pixar's Toy Story, the first-ever feature-length computer-animated film, grossing massive success.</p>
+				</div>
+
+				<!-- 1997 -->
+				<div class="timeline-item" data-category="corporate">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">1997</span>
+						<span class="timeline-title">Return to Apple as CEO</span>
+						<span class="timeline-tag">Corporate</span>
+					</div>
+					<p class="timeline-desc">Apple acquired NeXT for $400 million. Jobs returned to Apple, streamlined projects, and was appointed interim CEO to rescue the company from financial peril.</p>
+				</div>
+
+				<!-- 2001 -->
+				<div class="timeline-item" data-category="innovation">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">2001</span>
+						<span class="timeline-title">iPod & Apple Retail Stores</span>
+						<span class="timeline-tag">Innovation</span>
+					</div>
+					<p class="timeline-desc">Unveiled the first iPod ("1,000 songs in your pocket") alongside Apple's first dedicated brick-and-mortar retail stores.</p>
+				</div>
+
+				<!-- 2007 -->
+				<div class="timeline-item" data-category="innovation">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">2007</span>
+						<span class="timeline-title">The iPhone Launch</span>
+						<span class="timeline-tag">Innovation</span>
+					</div>
+					<p class="timeline-desc">Announced a three-in-one revolutionary device: a widescreen iPod, a mobile phone, and an internet communicator. The iPhone changed computing history.</p>
+				</div>
+
+				<!-- 2011 -->
+				<div class="timeline-item" data-category="personal">
+					<div class="timeline-dot"></div>
+					<div class="timeline-header">
+						<span class="timeline-date">2011</span>
+						<span class="timeline-title">Resignation & Passing</span>
+						<span class="timeline-tag">Personal</span>
+					</div>
+					<p class="timeline-desc">Resigned as CEO of Apple on August 24, and passed away due to complications from pancreatic cancer on October 5 in Palo Alto, CA, aged 56.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Interactive Typography/Calligraphy Corner -->
+		<section class="glass-card" id="sandbox-sec">
+			<h2 style="margin-bottom: 8px;">The Calligraphy Corner</h2>
+			<p style="margin-bottom: 24px;">
+				Steve Jobs's exposure to calligraphy at Reed College inspired the inclusion of beautifully designed fonts on the Macintosh. Experiment with dynamic text layouts below to see how font choices, letter spacing (tracking), and weights transform the written word.
+			</p>
+			
+			<div class="typography-sandbox">
+				<!-- Controls Panel -->
+				<div class="sandbox-controls">
+					<div class="control-group">
+						<label class="control-label">Typeface</label>
+						<select id="font-family-select" class="sandbox-select" onchange="updateSandbox()">
+							<option value="'Playfair Display', serif">Playfair Display (Elegant Serif)</option>
+							<option value="'Outfit', sans-serif" selected>Outfit (Modern Geometric)</option>
+							<option value="'Inter', sans-serif">Inter (Reading Sans-serif)</option>
+							<option value="monospace">Monospace (System Technical)</option>
+						</select>
+					</div>
+
+					<div class="control-group">
+						<label class="control-label">Font Size <span id="size-val">32px</span></label>
+						<input type="range" id="font-size-slider" class="sandbox-range" min="16" max="72" value="32" oninput="updateSandbox()" />
+					</div>
+
+					<div class="control-group">
+						<label class="control-label">Letter Spacing (Tracking) <span id="spacing-val">0px</span></label>
+						<input type="range" id="font-spacing-slider" class="sandbox-range" min="-4" max="20" value="0" oninput="updateSandbox()" />
+					</div>
+
+					<div class="control-group">
+						<label class="control-label">Font Weight <span id="weight-val">600</span></label>
+						<input type="range" id="font-weight-slider" class="sandbox-range" min="300" max="800" step="100" value="600" oninput="updateSandbox()" />
+					</div>
+				</div>
+
+				<!-- Render Display Panel -->
+				<div class="sandbox-display">
+					<textarea id="sandbox-textarea" class="sandbox-input-area" rows="3" oninput="checkInputEmpty()">"Design is not just what it looks like and feels like. Design is how it works."</textarea>
+					<div class="sandbox-note">Click and type to edit the quote text above.</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Interactive Quotes Slideshow -->
+		<section class="glass-card quotes-carousel" id="quotes-sec">
+			<!-- Navigation arrows -->
+			<button class="carousel-arrow prev" onclick="moveSlide(-1)" aria-label="Previous quote">&#8249;</button>
+			<button class="carousel-arrow next" onclick="moveSlide(1)" aria-label="Next quote">&#8250;</button>
+
+			<div class="carousel-track" id="carousel-track">
+				<div class="carousel-slide">
+					<div class="quote-icon">“</div>
+					<div class="quote-text">Stay hungry, stay foolish.</div>
+					<div class="quote-author">Whole Earth Catalog / Stanford Address</div>
+				</div>
+				<div class="carousel-slide">
+					<div class="quote-icon">“</div>
+					<div class="quote-text">The people who are crazy enough to think they can change the world are the ones who do.</div>
+					<div class="quote-author">Think Different Campaign (1997)</div>
+				</div>
+				<div class="carousel-slide">
+					<div class="quote-icon">“</div>
+					<div class="quote-text">Do you want to spend the rest of your life selling sugared water, or do you want a chance to change the world?</div>
+					<div class="quote-author">Steve Jobs to John Sculley (1983)</div>
+				</div>
+				<div class="carousel-slide">
+					<div class="quote-icon">“</div>
+					<div class="quote-text">Being the richest man in the cemetery doesn't matter to me. Going to bed at night saying we've done something wonderful... that's what matters to me.</div>
+					<div class="quote-author">Steve Jobs, Wall Street Journal (1993)</div>
+				</div>
+				<div class="carousel-slide">
+					<div class="quote-icon">“</div>
+					<div class="quote-text">I want to put a ding in the universe.</div>
+					<div class="quote-author">Steve Jobs</div>
+				</div>
+			</div>
+
+			<div class="carousel-nav" id="carousel-nav">
+				<!-- Dots generated via JavaScript -->
+			</div>
+		</section>
+
+		<!-- Visual Gallery Section -->
+		<section class="glass-card" id="gallery-sec">
+			<h2 style="margin-bottom: 24px;">Visual Archive</h2>
+			<div class="gallery-grid">
+				<div class="gallery-card">
+					<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Steve_Jobs_Headshot_2010_%28cropped_4%29.jpg/500px-Steve_Jobs_Headshot_2010_%28cropped_4%29.jpg" alt="Steve Jobs Portrait close-up" />
+					<div class="gallery-info">
+						<div class="gallery-title">Steve Jobs (2010)</div>
+						<div class="gallery-caption">Wikimedia headshot capturing Jobs in Palo Alto, California.</div>
+					</div>
+				</div>
+				<div class="gallery-card">
+					<img id="custom-illustration" src="mac_artwork.png" alt="Aesthetic Macintosh Retro Vector Artwork" />
+					<div class="gallery-info">
+						<div class="gallery-title">The Macintosh Legacy</div>
+						<div class="gallery-caption">Retro-futuristic aesthetic vector artwork celebrating the 1984 personal computer.</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Further Reading & References Section -->
+		<section class="glass-card" id="references-sec">
+			<h2 style="margin-bottom: 20px;">References & Biography Links</h2>
+			<ul class="refs-list">
+				<li class="ref-item">
+					<span class="ref-num">1</span>
+					<a href="https://en.wikipedia.org/wiki/Steve_Jobs" target="_blank" class="ref-link">Wikipedia — Detailed Steve Jobs Biography</a>
+				</li>
+				<li class="ref-item">
+					<span class="ref-num">2</span>
+					<a href="https://www.apple.com/stevejobs/" target="_blank" class="ref-link">Apple Inc. — Remembering Steve Jobs</a>
+				</li>
+				<li class="ref-item">
+					<span class="ref-num">3</span>
+					<a href="https://www.pixar.com" target="_blank" class="ref-link">Pixar — Studio History & Jobs' Legacy</a>
+				</li>
+				<li class="ref-item">
+					<span class="ref-num">4</span>
+					<a href="https://www.thewaltdisneycompany.com/" target="_blank" class="ref-link">The Walt Disney Company — Corporate Archive</a>
+				</li>
+			</ul>
+		</section>
+
+	</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Abin Antony. Built with HTML, CSS, & Vanilla JS.</p>
+		</div>
+	</footer>
+
+	<!-- Scripts -->
+	<script>
+		// Set current year
+		document.getElementById('year').textContent = new Date().getFullYear();
+
+		/* Era Tabs Logic */
+		function switchTab(event, tabId) {
+			// Remove active class from all tab buttons
+			const buttons = document.querySelectorAll('.tab-btn');
+			buttons.forEach(btn => btn.classList.remove('active'));
+
+			// Hide all tab content panes
+			const panes = document.querySelectorAll('.tab-pane');
+			panes.forEach(pane => pane.classList.remove('active'));
+
+			// Add active class to clicked button and target tab pane
+			event.currentTarget.classList.add('active');
+			document.getElementById(tabId).classList.add('active');
+		}
+
+		/* Timeline Filtering Logic */
+		function filterTimeline(category) {
+			// Update filter buttons active state
+			const filterButtons = document.querySelectorAll('.filter-btn');
+			filterButtons.forEach(btn => {
+				btn.classList.remove('active');
+				if (btn.getAttribute('onclick').includes(category)) {
+					btn.classList.add('active');
+				}
+			});
+
+			// Show/hide timeline items
+			const items = document.querySelectorAll('.timeline-item');
+			items.forEach(item => {
+				const itemCategory = item.getAttribute('data-category');
+				if (category === 'all' || itemCategory === category) {
+					item.classList.remove('hidden');
+					// Trigger scroll reveal refresh
+					setTimeout(() => {
+						const rect = item.getBoundingClientRect();
+						if (rect.top <= window.innerHeight * 0.9) {
+							item.classList.add('visible');
+						}
+					}, 50);
+				} else {
+					item.classList.add('hidden');
+					item.classList.remove('visible');
+				}
+			});
+		}
+
+		/* Scroll Reveal for Timeline Items */
+		function initScrollReveal() {
+			const items = document.querySelectorAll('.timeline-item');
+			
+			const observerOptions = {
+				root: null,
+				rootMargin: '0px',
+				threshold: 0.15
+			};
+
+			const observer = new IntersectionObserver((entries, observer) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						entry.target.classList.add('visible');
+					}
+				});
+			}, observerOptions);
+
+			items.forEach(item => {
+				observer.observe(item);
+			});
+		}
+
+		/* Typography Sandbox Logic */
+		function updateSandbox() {
+			const fontFamily = document.getElementById('font-family-select').value;
+			const fontSize = document.getElementById('font-size-slider').value;
+			const fontSpacing = document.getElementById('font-spacing-slider').value;
+			const fontWeight = document.getElementById('font-weight-slider').value;
+
+			const displayArea = document.getElementById('sandbox-textarea');
+
+			// Apply values
+			displayArea.style.fontFamily = fontFamily;
+			displayArea.style.fontSize = fontSize + 'px';
+			displayArea.style.letterSpacing = fontSpacing + 'px';
+			displayArea.style.fontWeight = fontWeight;
+
+			// Update text label values
+			document.getElementById('size-val').textContent = fontSize + 'px';
+			document.getElementById('spacing-val').textContent = fontSpacing + 'px';
+			document.getElementById('weight-val').textContent = fontWeight;
+		}
+
+		function checkInputEmpty() {
+			// Dynamic height adjustment if needed
+			const displayArea = document.getElementById('sandbox-textarea');
+			displayArea.style.height = 'auto';
+			displayArea.style.height = displayArea.scrollHeight + 'px';
+		}
+
+		/* Quotes Carousel Logic */
+		let currentSlideIndex = 0;
+		let slideInterval;
+		const slides = document.querySelectorAll('.carousel-slide');
+		const track = document.getElementById('carousel-track');
+		const dotsContainer = document.getElementById('carousel-nav');
+
+		// Create dots
+		slides.forEach((_, index) => {
+			const dot = document.createElement('button');
+			dot.classList.add('carousel-dot');
+			if (index === 0) dot.classList.add('active');
+			dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
+			dot.addEventListener('click', () => {
+				goToSlide(index);
+				resetInterval();
+			});
+			dotsContainer.appendChild(dot);
+		});
+
+		const dots = document.querySelectorAll('.carousel-dot');
+
+		function goToSlide(index) {
+			if (index < 0) {
+				currentSlideIndex = slides.length - 1;
+			} else if (index >= slides.length) {
+				currentSlideIndex = 0;
+			} else {
+				currentSlideIndex = index;
+			}
+
+			// Move track
+			track.style.transform = `translateX(-${currentSlideIndex * 100}%)`;
+
+			// Update active dots
+			dots.forEach(dot => dot.classList.remove('active'));
+			dots[currentSlideIndex].classList.add('active');
+		}
+
+		function moveSlide(direction) {
+			goToSlide(currentSlideIndex + direction);
+			resetInterval();
+		}
+
+		function startInterval() {
+			slideInterval = setInterval(() => {
+				goToSlide(currentSlideIndex + 1);
+			}, 6000); // Auto change slide every 6 seconds
+		}
+
+		function resetInterval() {
+			clearInterval(slideInterval);
+			startInterval();
+		}
+
+		// Initialize scripts on load
+		window.addEventListener('DOMContentLoaded', () => {
+			initScrollReveal();
+			updateSandbox();
+			checkInputEmpty();
+			startInterval();
+			
+			// Initial call to timeline trigger visibility of above-fold items
+			setTimeout(() => {
+				const items = document.querySelectorAll('.timeline-item');
+				items.forEach(item => {
+					const rect = item.getBoundingClientRect();
+					if (rect.top <= window.innerHeight * 0.9) {
+						item.classList.add('visible');
+					}
+				});
+			}, 200);
+		});
+	</script>
+</body>
+</html>
